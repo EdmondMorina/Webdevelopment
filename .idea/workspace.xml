@@ -5,8 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f34a4d34-617a-4eca-b407-a77ce090a892" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Les 6 Labo 6/Opdracht 3/Opdracht cv/cv.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Les 6 Labo 6/Opdracht 3/Opdracht cv/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Les 10Labo10/Persoonlijke homepagina/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -31,23 +30,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000006037611435" />
-      <entry key="MS500" value="1.0893334528462466" />
-      <entry key="S2" value="2.1136268730109045" />
-      <entry key="S5" value="2.9889052679133727" />
-      <entry key="S10" value="3.4459774928555875" />
-      <entry key="S30" value="4.011558686292359" />
-      <entry key="S60" value="4.361188067644935" />
-      <entry key="M2" value="4.862822508795946" />
-      <entry key="M5" value="9.747083190355452" />
-      <entry key="M10" value="18.548760437881977" />
-      <entry key="M15" value="24.120823555667183" />
-      <entry key="M30" value="31.96051760124069" />
-      <entry key="H1" value="37.00857381458631" />
-      <entry key="H2" value="39.87598612010512" />
-      <entry key="H4" value="41.40451999235498" />
-      <entry key="D1" value="42.72931398925675" />
-      <entry key="W1" value="42.96121204103962" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000548556595832" />
+      <entry key="S2" value="1.0860611351238736" />
+      <entry key="S5" value="1.3808486731951457" />
+      <entry key="S10" value="1.849078368323506" />
+      <entry key="S30" value="5.445991575331153" />
+      <entry key="S60" value="9.37602852917402" />
+      <entry key="M2" value="12.97447081307197" />
+      <entry key="M5" value="19.816423271275596" />
+      <entry key="M10" value="29.317350085242474" />
+      <entry key="M15" value="35.309912805645226" />
+      <entry key="M30" value="43.82629969872262" />
+      <entry key="H1" value="49.36739313433863" />
+      <entry key="H2" value="52.53428890490605" />
+      <entry key="H4" value="54.22803576472307" />
+      <entry key="D1" value="55.69908497448367" />
+      <entry key="W1" value="55.95687321859866" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -69,23 +68,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8705510960623712" />
-      <entry key="MS500" value="1.0597424333297372" />
-      <entry key="S2" value="2.0995782176851385" />
-      <entry key="S5" value="2.9810082931083715" />
-      <entry key="S10" value="3.4414247522969883" />
-      <entry key="S30" value="4.009737531726988" />
-      <entry key="S60" value="4.36015977718407" />
-      <entry key="M2" value="4.8617733640048355" />
-      <entry key="M5" value="9.742866161179228" />
-      <entry key="M10" value="18.543181729621306" />
-      <entry key="M15" value="24.115644638887353" />
-      <entry key="M30" value="31.956903885331176" />
-      <entry key="H1" value="37.00643787292891" />
-      <entry key="H2" value="39.87482478784083" />
-      <entry key="H4" value="41.40391445601784" />
-      <entry key="D1" value="42.72920947524147" />
-      <entry key="W1" value="42.96119702067741" />
+      <entry key="MS100" value="0.6241652744508059" />
+      <entry key="MS500" value="0.9100857257893125" />
+      <entry key="S2" value="1.0594644192578087" />
+      <entry key="S5" value="1.3655781152616948" />
+      <entry key="S10" value="1.8379944650200994" />
+      <entry key="S30" value="5.4330753557221465" />
+      <entry key="S60" value="9.364510385629709" />
+      <entry key="M2" value="12.966210635810652" />
+      <entry key="M5" value="19.809177403406217" />
+      <entry key="M10" value="29.310254481401014" />
+      <entry key="M15" value="35.303675596178635" />
+      <entry key="M30" value="43.82210047452109" />
+      <entry key="H1" value="49.36494038221539" />
+      <entry key="H2" value="52.53296144490894" />
+      <entry key="H4" value="54.22734498431656" />
+      <entry key="D1" value="55.69896592725461" />
+      <entry key="W1" value="55.95685611376844" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -100,33 +99,33 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "DefaultHtmlFileTemplate": "HTML File",
-    "JavaScript Debug.index.html.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "javascript.preferred.runtime.type.id": "node",
-    "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "C:/Users/morin/OneDrive/Documenten/GitHub/webdevelopment",
-    "list.type.of.created.stylesheet": "CSS",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "preferences.general",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;JavaScript Debug.index.html.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/morin/OneDrive/Documenten/GitHub/webdevelopment&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.general&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\morin\OneDrive\Documenten\GitHub\webdevelopment\Les 5 Labo 5\Demonstratie DOM Tree" />
@@ -186,6 +185,7 @@
       <workItem from="1792869188887" duration="389000" />
       <workItem from="1793097229330" duration="8000" />
       <workItem from="1793365517116" duration="2044000" />
+      <workItem from="1796848418027" duration="372000" />
     </task>
     <servers />
   </component>
