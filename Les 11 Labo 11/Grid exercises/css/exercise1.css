@@ -1,0 +1,11 @@
+.container{
+    background-color: cornflowerblue;
+    display: grid;                          /* maak van de container een grid */
+    grid-template-columns: repeat(3, 1fr);  /* 3 kolommen, elk even breed (1 fractie) */
+}
+
+.container .block{
+    margin:50px;
+    padding:50px;
+    background-color: white;
+}
